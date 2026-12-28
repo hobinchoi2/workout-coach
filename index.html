@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Full-Body Workout Coach</title>
+<meta name="claude:search" content="Full-body workout coach for phones. workout tracker, logbook, muscle fatigue map, personal trainer.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15171b);--line:light-dark(#e6ebf2,#1f232a);--box:light-dark(#fff,#1c1f25);--ink:light-dark(#1b1e25,#eceef2);--soft:light-dark(#eef2f8,#292e37);--mid:light-dark(#565b66,#aeb4bf);--blue:#1d4ed0;--link:light-dark(#1d4ed0,#9db8ff);--red:#c8281f;--redt:light-dark(#b71a13,#ff8f88)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg) linear-gradient(var(--line) 1px,transparent 1px);background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:20px 20px;color:var(--ink);font:400 16px/1.55 "IBM Plex Sans KR","Apple SD Gothic Neo","Noto Sans KR",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere;padding-bottom:150px}
+main,.in{max-width:720px;margin:auto;padding-inline:16px}
+header{padding-top:16px}header .top{align-items:baseline}#sub{display:flex;gap:14px;margin:2px 0 0}#sub b{margin-left:auto}#prog{height:14px;border:2px solid var(--ink);background:var(--box);margin-top:6px}#arc{display:block;height:100%;background:var(--blue);width:0}
+h1{font-size:30px;line-height:1.15;font-weight:700;margin:0}h2{font-size:21px;font-weight:700;margin:30px 0 10px;line-height:1.25}h3{font-size:20px;font-weight:700;margin:0;line-height:1.3}
+p{margin:0 0 8px}small,.s{font-size:14px;color:var(--mid)}a{color:var(--link)}b{font-weight:700}
+.pen{font-family:"Nanum Pen Script","IBM Plex Sans KR",cursive;color:var(--link);font-size:26px;line-height:1.05}
+button,select,input,textarea{font:inherit;color:inherit;border:1.5px solid var(--ink);border-radius:0;background:var(--box);min-height:44px;padding:8px 12px}
+button{font-weight:600;cursor:pointer}button:disabled{opacity:.45}:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+.pri{background:var(--blue);border-color:var(--blue);color:#fff}.on{background:var(--ink);color:var(--bg)}.wide{width:100%}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.pri.wide{min-height:54px;font-size:18px;font-weight:700}
+.card{padding:22px 0;border-top:2px solid var(--ink);margin-top:14px}.top{display:flex;justify-content:space-between;gap:10px;align-items:start}
+table{width:100%;border-collapse:collapse;background:var(--box);border:2px solid var(--ink);font-size:15px}td,th{border:1px solid var(--ink);padding:8px;text-align:left}th{font-size:14px;background:var(--soft)}
+.sets td:last-child{width:66px}.sets td{padding:6px 8px}.sel td:first-child{box-shadow:inset 5px 0 var(--blue)}.val{border:0;background:none;padding:0;width:100%;text-align:left;font-weight:400}.val.pen{font-size:27px}
+.chk{width:48px;height:48px;padding:0;border:2px solid var(--ink);background:var(--box);color:var(--link);font-size:17px;font-weight:700;display:grid;place-items:center}.chk svg{width:100%}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.pair p{margin-bottom:3px}
+.num{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;background:var(--box);border:2px solid var(--ink)}.num button{border:0;padding:0;background:none;font-size:24px;min-height:50px}.num input{border:0;background:none;padding:0;text-align:center;font-weight:700;font-size:18px;width:100%}
+.st{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 0}.st p{margin:0}.st>b{text-align:center}
+.feel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+details summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;color:var(--link)}
+.list{border:2px solid var(--ink);background:var(--box)}.list details{border-bottom:1px solid var(--ink);padding:0 10px}.list details:last-child{border:0}.list summary{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 10px;color:var(--ink);padding:9px 0;font-weight:400}.list summary span:last-child{font-size:14px;color:var(--mid);grid-column:1}
+dl{margin:0 0 10px;display:grid;grid-template-columns:64px minmax(0,1fr);gap:6px 10px}dt{font-weight:700}dd{margin:0}
+.ref{font-size:14px;margin:0 0 6px;padding:0;list-style:none}.ref li{margin-bottom:6px}.g{font-weight:700}
+.warn{background:var(--red);color:#fff;padding:14px 16px;margin:12px 0}
+nav{position:fixed;inset:auto 0 0;background:var(--box);border-top:2px solid var(--ink);z-index:3;padding-bottom:env(safe-area-inset-bottom,0px)}nav .in{display:grid;grid-template-columns:repeat(3,1fr);padding-inline:0}nav button{border:0;background:none;min-height:54px}nav .on{background:var(--ink)}
+#rest{position:fixed;inset:auto 0 calc(56px + env(safe-area-inset-bottom,0px));background:var(--red);color:#fff;z-index:2}#rest .in{display:flex;align-items:center;gap:8px;padding-block:8px}#rest b{font-size:28px;flex:1;font-variant-numeric:tabular-nums}#rest button{background:#fff;color:#8d130d;border:0}
+[hidden]{display:none!important}
+.bar{display:grid;gap:8px;align-items:center;margin-bottom:7px}.bar i{display:block;height:14px;background:var(--blue);border:1px solid var(--ink);min-width:2px}
+.msg{padding:12px 14px;border:2px solid var(--ink);margin-bottom:10px;white-space:pre-wrap}.me{background:var(--ink);color:var(--bg);margin-left:15%}.ai{background:var(--box)}.box{border:2px solid var(--ink);background:var(--box);padding:12px;margin-top:10px}
+textarea{width:100%;min-height:84px;resize:vertical}label.chkline{display:flex;gap:10px;align-items:center;min-height:44px}label.chkline input{width:22px;min-height:22px;height:22px;flex:none}
+.ask{display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px;align-items:center;margin:8px 0}.ask button{padding:6px 2px;font-size:15px}
+.week{display:grid;grid-template-columns:repeat(7,1fr);background:var(--box);border:2px solid var(--ink);text-align:center;font-size:14px;margin-top:12px}.week div{height:72px;border-right:1px solid var(--ink);padding-top:2px;position:relative}.week div:last-child{border:0}.week .pen{font-size:19px;padding-top:12px;margin:0;white-space:nowrap}
+.seal{position:absolute;inset:25px 2px 4px;border:2.5px solid var(--redt);border-radius:50%;color:var(--redt);font-weight:700;font-size:13px;display:grid;place-items:center;transform:rotate(-12deg)}
+.map{background:light-dark(#fff,#e6e8ec);color:#1b1e25;border:2px solid var(--ink);padding:10px}.map svg{display:block;width:100%}.two{display:grid;grid-template-columns:1fr 1fr;max-width:460px;margin:auto}.two p{text-align:center;font-size:14px;margin:0}.map .top{font-size:14px}
+.ramp{display:block;height:14px;border:1px solid #1b1e25;margin-top:8px;background:linear-gradient(90deg,#fff,#ffd9cf 15%,#fb9a83 38%,#dc4532 69%,#8a1212)}
+.mini{display:grid;grid-template-columns:76px 1fr;gap:16px;align-items:center;margin-top:12px}.mini p{margin:0}.mini b{font-size:20px}
+.sw{display:inline-block;width:16px;height:16px;border:1px solid #1b1e25;vertical-align:-2px;margin-right:6px}
+#save{padding-top:8px}
+@media(prefers-reduced-motion:no-preference){#arc{transition:width .3s}}
+.ask{grid-template-columns:92px minmax(0,1fr)!important}.ask button{padding:8px 4px}#date{white-space:nowrap}dl{grid-template-columns:84px minmax(0,1fr)}
+</style></head><body>
+<header><div class="in"><div class="top"><h1 id="ttl">Workout</h1><span id="date" class="pen"></span></div><p id="sub">Loading your log</p><div id="prog" role="img" aria-label="Set progress" hidden><i id="arc"></i></div></div></header>
+<main><div id="save" class="s" role="status"></div><div id="view"></div></main>
+<div id="rest" hidden><div class="in"><b id="clock">0:00</b><button id="plus30">+30s</button><button id="skip">Skip</button></div></div>
+<nav><div class="in" id="tabs"></div></nav>
+<script src="demo.js"></script><script src="program.js"></script><script src="engine.js"></script><script src="app.js"></script>
+</body></html>
