@@ -1,5 +1,7 @@
 # Full-Body Workout Coach
 
+**[Try the live demo](https://hobinchoi2.github.io/workout-coach/)**: no sign-up, invented data, best on a phone.
+
 A phone-sized web app that **automatically recommends a full-body routine fitted to me**. It is built on seven training principles and published research. It also logs each set and shows an estimate of how tired each muscle is right now.
 
 | Logging a workout | Muscle fatigue map |
@@ -75,7 +77,7 @@ After four to six weeks of use, compare the predicted recovery with the actual a
 
 ## Try it
 
-Open `index.html` in a browser. No installation is needed. The demo starts with invented workouts and saves only in your browser. AI coaching and photo comparison are turned off, because they work only inside Claude.
+Open the [live demo](https://hobinchoi2.github.io/workout-coach/), or download the files and open `index.html` in a browser. No installation is needed. The demo starts with invented workouts and saves only in your browser. AI coaching and photo comparison are turned off, because they work only inside Claude.
 
 Run the rule tests with Node.js:
 
